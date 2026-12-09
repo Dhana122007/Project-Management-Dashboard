@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project Management Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>ProjectHub</h2>
+    <p>Dashboard</p>
+    <p>My Projects</p>
+    <p>My Tasks</p>
+</div>
+
+<div class="main">
+    <h1>Project Management Dashboard</h1>
+    <p>Manage your projects and tasks easily.</p>
+
+    <div class="stats">
+        <div class="card">
+            <h3>Total Projects</h3>
+            <h2>4</h2>
+        </div>
+        <div class="card">
+            <h3>Total Tasks</h3>
+            <h2 id="total">0</h2>
+        </div>
+        <div class="card">
+            <h3>Completed Tasks</h3>
+            <h2 id="completed">0</h2>
+        </div>
+    </div>
+
+    <h2>My Tasks</h2>
+
+    <div class="task-form">
+        <input type="text" id="taskInput"
+        placeholder="Enter a new task">
+
+        <select id="priority">
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+        </select>
+
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
